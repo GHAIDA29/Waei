@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>وَعِيّ | رصد الشائعات</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+    <header class="top-bar">
+
+        <div class="logo">وَعِيّ</div>
+
+        <nav>
+            <a href="index.html">الرئيسية</a>
+            <a href="about.html">عن المنصة</a>
+            <a href="rumours.html" class="active">رصد الشائعات</a>
+            <a href="contact.html"> تواصل معنا</a>
+
+        </nav>
+
+    </header>
+
+    <main class="page-content">
+
+        <section class="page-heading">
+
+            <h1>رصد الشائعات ومكافحة التضليل</h1>
+
+            <p>
+                تحقق من الأخبار والروابط والمقاطع المتداولة
+                قبل تصديقها أو مشاركتها.
+            </p>
+
+            <img src="https://images.unsplash.com/photo-1584433144859-1fc3ab64a957?auto=format&fit=crop&w=1000&q=80"
+     alt="الأمن السيبراني والحماية الرقمية"
+     class="section-image">
+
+        </section>
+
+        <section class="card">
+
+            <h2>تجربة فحص الخبر</h2>
+
+            <p>
+                اكتبي نص الخبر أو الادعاء لتجربة مؤشرات التحقق:
+            </p>
+
+            <p class="note">
+                ملاحظة: هذه الأداة نموذج توعوي تجريبي يعتمد على
+                كلمات ومؤشرات إرشادية، وليست نظامًا فعليًا
+                للتحقق من الأخبار عبر الإنترنت.
+            </p>
+
+            <textarea
+                id="newsInput"
+                placeholder="اكتبي الخبر هنا..."
+            ></textarea>
+
+            <button type="button" onclick="checkNews()">
+                فحص الخبر
+            </button>
+
+            <div class="samples">
+
+                <h3>أمثلة سريعة للتجربة</h3>
+
+                <button type="button"
+                    onclick="fillSample('عاجل انشر قبل الحذف رابط تحديث بيانات فوري')">
+                    مثال شائعة
+                </button>
+
+                <button type="button"
+                    onclick="fillSample('بحسب بيان رسمي من الجهة المختصة تم توضيح الإجراءات')">
+                    مثال مؤشر رسمي
+                </button>
+
+                <button type="button"
+                    onclick="fillSample('مقطع متداول يقال إنه حدث اليوم دون ذكر مصدر')">
+                    مثال يحتاج تحقق
+                </button>
+
+            </div>
+
+            <div id="newsResult" class="result-box" style="display:none;"></div>
+
+        </section>
+
+        <section class="card">
+
+            <h2>كيف نرصد الشائعات؟</h2>
+
+            
+
+            <div class="info-item">
+
+                <h3>1. اسأل عن المصدر الرسمي</h3>
+
+                <p>
+                    ابحثي عن الخبر في المواقع والحسابات الرسمية
+                    للجهات المختصة قبل تصديقه.
+                </p>
+
+            </div>
+
+            <div class="info-item">
+
+                <h3>2. تأكدي من وقت المقطع ومكانه</h3>
+
+                <p>
+                    قد يعاد نشر مقاطع وصور قديمة أو من أماكن أخرى
+                    على أنها أحداث حديثة.
+                </p>
+
+            </div>
+
+            <div class="info-item">
+
+                <h3>3. لا تفتحي الروابط المشبوهة</h3>
+
+                <p>
+                    تجنبي الروابط المجهولة التي تطلب بياناتك
+                    أو معلوماتك الشخصية.
+                </p>
+
+            </div>
+
+        </section>
+
+        <section class="card">
+
+            <h2>مؤشرات الشائعات والروابط المشبوهة</h2>
+
+            <div class="table-container">
+
+                <table>
+
+                    <tr>
+                        <th>نوع التهديد</th>
+                        <th>العلامة التحذيرية</th>
+                        <th>الإجراء المناسب</th>
+                    </tr>
+
+                    <tr>
+                        <td>روابط التصيد الاحتيالي</td>
+                        <td>عناوين مواقع غريبة أو تطلب بيانات الدخول والرموز السرية</td>
+                        <td>عدم إدخال البيانات وإغلاق الصفحة</td>
+                    </tr>
+
+                    <tr>
+                        <td>أخبار الأزمات المضللة</td>
+                        <td>عناوين مثيرة للقلق أو استعجال النشر دون مصدر موثوق</td>
+                        <td>الرجوع إلى المصادر الرسمية</td>
+                    </tr>
+
+                    <tr>
+                        <td>المقاطع القديمة</td>
+                        <td>مقاطع قديمة أو من أماكن أخرى تُنسب إلى أحداث غير مرتبطة بها</td>
+                        <td>التحقق من تاريخ ومصدر المقطع قبل تصديقه أو إرساله</td>
+                    </tr>
+
+                </table>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>وَعِيّ | منصة للتوعية الرقمية ومكافحة التضليل الإعلامي</p>
+    </footer>
+
+</body>
+</html>
